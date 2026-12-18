@@ -15,14 +15,14 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/kitknox/ios_system-rootshell.git",
-            exact: "0.1.4"
+            exact: "0.1.5"
         ),
     ],
     targets: [
         .binaryTarget(
             name: "joe",
-            url: "https://github.com/kitknox/joe-rootshell/releases/download/v0.1.5/joe.xcframework.zip",
-            checksum: "e17f349c41844747f238982000d76ddc9e1c5f098c3b8f6d5299dfa36abad1f2"
+            url: "https://github.com/kitknox/joe-rootshell/releases/download/v0.1.6/joe.xcframework.zip",
+            checksum: "f5623894848ff9afe2ef38e4b92bc7fc9fc2af3c1ac2dc83bbfeab8bf31b163b"
         ),
         .target(
             name: "JoeDependencies",

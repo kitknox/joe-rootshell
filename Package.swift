@@ -15,7 +15,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/kitknox/ios_system-rootshell.git",
-            exact: "0.1.5"
+            .upToNextMinor(from: "0.1.5")
         ),
     ],
     targets: [
